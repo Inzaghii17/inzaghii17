@@ -8,8 +8,6 @@
 [![Codeforces](https://img.shields.io/badge/Codeforces-Inzaghii-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Inzaghii)
 [![GitHub](https://img.shields.io/badge/GitHub-Inzaghii17-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Inzaghii17)
 
-</div>
-
 ---
 
 ### about
@@ -23,6 +21,7 @@ When I'm not staring at a terminal (probably in Vim), I'm usually playing acoust
 ### what i'm up to right now
 
 - **Building [HarmonicCanvas](https://github.com/Inzaghii17)** — a real-time audio-to-visual pipeline in Python, PyTorch, FastAPI, and WebGL that listens to live music and turns chords, energy, and mood into reactive colors and fluid visuals.
+- **Grinding toward Specialist on Codeforces** — working through problem sets, reviewing contests, and slowly getting better at spotting the right intuition faster (one WA at a time).
 - **Exploring a bunch of rabbit holes** — lately that's meant diving into systems programming, databases, machine learning, deep learning, and AI agents. I just genuinely enjoy seeing how all these pieces fit together under the hood.
 
 ---
@@ -35,7 +34,7 @@ When I'm not staring at a terminal (probably in Vim), I'm usually playing acoust
 | **web & data** | React · Flask · FastAPI · TailwindCSS · MySQL · MongoDB |
 | **tools & os** | Linux · Git · Vim · Bash · Maven · PyTorch |
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,c,py,java,js,react,flask,fastapi,tailwind,mysql,mongodb,pytorch,linux,vim,git,bash&theme=dark" alt="Tech Stack Icons" />
 </p>
 
@@ -44,17 +43,15 @@ When I'm not staring at a terminal (probably in Vim), I'm usually playing acoust
 ### currently listening
 
 <a href="https://open.spotify.com/user/Inzaghee">
-  <img src="https://novatorem-six-blush.vercel.app/?show_status=true" alt="Spotify Now Playing" width="400"/>
+  <img src="https://novatorem-six-blush.vercel.app/?show_status=true&v=6" alt="Spotify Now Playing" width="400"/>
 </a>
 
 ---
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Inzaghii17&show_icons=true&theme=transparent&hide_border=true&hide_title=true&count_private=true" alt="GitHub Stats" height="145" />
-</div>
+<img src="https://github-readme-stats.vercel.app/api?username=Inzaghii17&show_icons=true&theme=transparent&hide_border=true&hide_title=true&count_private=true" alt="GitHub Stats" height="145" />
 
----
+<br/><br/>
 
-<div align="center">
-  <img src="./cp-stats.svg" alt="Combined LeetCode and Codeforces Solved Count" />
+<img src="./cp-stats.svg" alt="Combined LeetCode and Codeforces Solved Count" />
+
 </div>
