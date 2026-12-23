@@ -22,10 +22,8 @@ When I'm not staring at a terminal (probably in Vim), I'm usually playing acoust
 
 ### what i'm up to right now
 
-- Building **HarmonicCanvas** — a real-time audio-to-visual pipeline (Python, PyTorch, FastAPI, WebGL)
-- Tinkering with neural nets from scratch (`miniatureNN`)
-- Trying to push my rating up on Codeforces & keeping the LeetCode streak alive
-- Messing around with systems programming, databases, and full-stack apps
+- **Building [HarmonicCanvas](https://github.com/Inzaghii17)** — a real-time audio-to-visual pipeline in Python, PyTorch, FastAPI, and WebGL that listens to live music and turns chords, energy, and mood into reactive colors and fluid visuals.
+- **Exploring a bunch of rabbit holes** — lately that's meant diving into systems programming, databases, machine learning, deep learning, and AI agents. I just genuinely enjoy seeing how all these pieces fit together under the hood.
 
 ---
 
@@ -53,4 +51,10 @@ When I'm not staring at a terminal (probably in Vim), I'm usually playing acoust
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Inzaghii17&show_icons=true&theme=transparent&hide_border=true&hide_title=true&count_private=true" alt="GitHub Stats" height="145" />
+</div>
+
+---
+
+<div align="center">
+  <img src="./cp-stats.svg" alt="Combined LeetCode and Codeforces Solved Count" />
 </div>
