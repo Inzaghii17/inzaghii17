@@ -2,65 +2,55 @@
 
 # Ishank Choudhary
 
-### Computer Science & Mathematics @ IIIT-Delhi
+**CS & Applied Math @ IIIT-Delhi** · *figuring out how things work under the hood*
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Data+Structures+%26+Algorithms;Machine+Learning;Systems+Programming;Full-Stack+Development;Linux+%26+Low-Level+Programming&font=Fira+Code&center=true&width=600&height=45&color=58A6FF&vCenter=true&pause=1000&size=22" />
+[![LeetCode](https://img.shields.io/badge/LeetCode-Ishankk__17-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Ishankk_17/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Inzaghii-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Inzaghii)
+[![GitHub](https://img.shields.io/badge/GitHub-Inzaghii17-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Inzaghii17)
 
 </div>
 
 ---
 
-## 🚀 About Me
+### about
 
-I enjoy understanding how things work under the hood — from operating systems and low-level programming to backend systems and databases. Most of my time currently goes into DSA, systems-oriented projects, and building full-stack applications while learning better software engineering practices along the way.
+I like building things from scratch and poking around beneath the surface — whether that's writing OS modules in C, building neural networks with raw Python and basic calculus, or grinding out a tricky CP problem.
+
+When I'm not staring at a terminal (probably in Vim), I'm usually playing acoustic guitar, running, or listening to music.
 
 ---
 
-## 🧠 Languages
+### what i'm up to right now
+
+- Building **HarmonicCanvas** — a real-time audio-to-visual pipeline (Python, PyTorch, FastAPI, WebGL)
+- Tinkering with neural nets from scratch (`miniatureNN`)
+- Trying to push my rating up on Codeforces & keeping the LeetCode streak alive
+- Messing around with systems programming, databases, and full-stack apps
+
+---
+
+### stack
+
+| | |
+| :--- | :--- |
+| **languages** | C++ · C · Python · Java · JavaScript |
+| **web & data** | React · Flask · FastAPI · TailwindCSS · MySQL · MongoDB |
+| **tools & os** | Linux · Git · Vim · Bash · Maven · PyTorch |
 
 <p align="left">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-283593?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-EA6C00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
+  <img src="https://skillicons.dev/icons?i=cpp,c,py,java,js,react,flask,fastapi,tailwind,mysql,mongodb,pytorch,linux,vim,git,bash&theme=dark" alt="Tech Stack Icons" />
 </p>
 
 ---
 
-## ⚙️ Frameworks & Technologies
-
-<p align="left">
-  <img src="https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Flask-1E1E1E?style=for-the-badge&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TailwindCSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8"/>
-  <img src="https://img.shields.io/badge/JavaFX-E76F00?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Java_Swing-B91C1C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/MySQL-0B1120?style=for-the-badge&logo=mysql&logoColor=3E9BFF"/>
-  <img src="https://img.shields.io/badge/MongoDB-052E16?style=for-the-badge&logo=mongodb&logoColor=22C55E"/>
-</p>
-
----
-
-## 🛠️ Tools & Platforms
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032"/>
-  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=FCC624"/>
-  <img src="https://img.shields.io/badge/Maven-7F1D1D?style=for-the-badge&logo=apachemaven&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bash-374151?style=for-the-badge&logo=gnubash&logoColor=white"/>
-</p>
-
----
-
-
-## 🎵 yeah i really like music
-
-<div align="left">
+### currently listening
 
 <a href="https://open.spotify.com/user/Inzaghee">
-  <img src="https://novatorem-six-blush.vercel.app/?show_status=true" alt="Spotify Now Playing" width="420"/>
+  <img src="https://novatorem-six-blush.vercel.app/?show_status=true" alt="Spotify Now Playing" width="400"/>
 </a>
 
+---
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Inzaghii17&show_icons=true&theme=transparent&hide_border=true&hide_title=true&count_private=true" alt="GitHub Stats" height="145" />
 </div>
