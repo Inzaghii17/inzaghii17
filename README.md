@@ -14,7 +14,9 @@
 
 I like building things from scratch and poking around beneath the surface — whether that's writing OS modules in C, building neural networks with raw Python and basic calculus, or grinding out a tricky CP problem.
 
-When I'm not staring at a terminal (probably in Vim), I'm usually playing acoustic guitar, running, or listening to music.
+When I'm not staring at a neovim, I'm usually playing acoustic guitar, running, or listening to music.
+
+Sometimes i play poker. Highest ever gotten was a straight flush.
 
 ---
 
