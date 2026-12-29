@@ -2,7 +2,7 @@
 
 # Ishank Choudhary
 
-**CS & Applied Math @ IIIT-Delhi** · *figuring out how things work under the hood*
+**CS & Applied Math @ IIIT-Delhi** 
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-Ishankk__17-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Ishankk_17/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-Inzaghii-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Inzaghii)
